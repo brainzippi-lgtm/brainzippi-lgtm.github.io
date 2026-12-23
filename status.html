@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Brainzippi Live Automation Status</title>
+  <style>
+    :root {
+      --bg: #081226;
+      --card: #101f3d;
+      --border: #1e3766;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --green: #22c55e;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: radial-gradient(circle at top, #102a5c 0%, var(--bg) 65%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .brand { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .brand span { color: var(--blue); }
+    .btn {
+      background: #1d4ed8;
+      color: #fff;
+      border: 0;
+      border-radius: 10px;
+      padding: 9px 14px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+    .status-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+    }
+    .pill.running { background: rgba(245, 158, 11, 0.18); color: #fbbf24; }
+    .pill.success { background: rgba(34, 197, 94, 0.18); color: #4ade80; }
+    .pill.failed { background: rgba(239, 68, 68, 0.18); color: #f87171; }
+    .dot {
+      width: 9px; height: 9px; border-radius: 50%; background: currentColor;
+    }
+    .pill.running .dot { animation: pulse 1.1s infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(1.35); }
+    }
+    .meta { color: var(--muted); font-size: 0.85rem; margin-top: 8px; line-height: 1.5; }
+    h2 { font-size: 1rem; margin: 0 0 12px; color: #cbd5e1; }
+    .video-item {
+      padding: 12px;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(56, 189, 248, 0.15);
+      margin-bottom: 10px;
+    }
+    .video-item:last-child { margin-bottom: 0; }
+    .v-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .v-title { font-weight: 700; margin: 4px 0 6px; font-size: 0.96rem; }
+    .v-time { font-size: 0.82rem; color: var(--muted); }
+    a.link {
+      display: inline-block;
+      margin-top: 6px;
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+    .run-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.07);
+      font-size: 0.86rem;
+    }
+    .run-row:last-child { border-bottom: 0; }
+    .footer-note { text-align: center; color: var(--muted); font-size: 0.78rem; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="header">
+      <div class="brand">Brain<span>zippi</span> Live Status</div>
+      <button class="btn" onclick="loadStatus(true)">Refresh</button>
+    </div>
+
+    <div class="card" id="hero">
+      <div class="status-row">
+        <div class="pill running" id="statusPill"><span class="dot"></span><span id="statusText">Loading...</span></div>
+        <div style="font-size:0.84rem;color:var(--muted)" id="runBadge"></div>
+      </div>
+      <div style="font-weight:700;font-size:1.05rem;margin-top:10px" id="phaseText">Fetching latest automation status...</div>
+      <div class="meta" id="timeMeta"></div>
+      <div id="actionLinkWrap"></div>
+    </div>
+
+    <div class="card">
+      <h2>Latest Scheduled Videos (US &amp; IST Timings)</h2>
+      <div id="videosList" class="meta">Loading videos...</div>
+    </div>
+
+    <div class="card">
+      <h2>Recent Cloud Runs</h2>
+      <div id="runsList" class="meta">Loading history...</div>
+    </div>
+
+    <div class="footer-note">
+      Auto-refreshes every 15s &middot; Daily cloud schedule: 12:00 UTC (7:00 AM EST / 5:30 PM IST)
+    </div>
+  </div>
+
+  <script>
+    function fmtTime(iso) {
+      if (!iso) return "Not scheduled";
+      const d = new Date(iso);
+      const est = d.toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true });
+      const ist = d.toLocaleString("en-IN", { timeZone: "Asia/Kolkata", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", hour12: true });
+      return `${est} EST (${ist} IST)`;
+    }
+
+    async function loadStatus() {
+      try {
+        const res = await fetch("./status.json?t=" + Date.now(), { cache: "no-store" });
+        const data = await res.json();
+
+        const st = (data.status || "running").toLowerCase();
+        const pill = document.getElementById("statusPill");
+        pill.className = "pill " + (st === "success" ? "success" : st === "failed" ? "failed" : "running");
+        document.getElementById("statusText").textContent = st;
+        document.getElementById("runBadge").textContent = data.run_number ? `Run #${data.run_number} · ${data.us_date || ""}` : (data.us_date || "");
+        document.getElementById("phaseText").textContent = data.phase || "";
+        document.getElementById("timeMeta").textContent = `Last updated: ${fmtTime(data.updated_at_utc)}`;
+
+        const linkWrap = document.getElementById("actionLinkWrap");
+        linkWrap.innerHTML = data.run_url
+          ? `<a class="link" href="${data.run_url}" target="_blank" rel="noopener">Open GitHub Actions Live Logs &rarr;</a>`
+          : "";
+
+        const vids = [];
+        if (data.long_video) vids.push({ kind: "Long Video + Thumbnail", ...data.long_video });
+        for (const sh of (data.shorts || [])) {
+          vids.push({ kind: `Short #${sh.short_index || ""}`, ...sh });
+        }
+
+        const vEl = document.getElementById("videosList");
+        if (!vids.length) {
+          vEl.textContent = "No videos recorded yet.";
+        } else {
+          vEl.innerHTML = vids.map(v => `
+            <div class="video-item">
+              <div class="v-tag">${v.kind}${v.duration_sec ? ` · ${v.duration_sec}s` : ""}</div>
+              <div class="v-title">${v.title || "Untitled"}</div>
+              <div class="v-time">Schedule: ${fmtTime(v.publish_at_utc)}</div>
+              ${v.url ? `<a class="link" href="${v.url}" target="_blank" rel="noopener">${v.url} &rarr;</a>` : ""}
+            </div>
+          `).join("");
+        }
+
+        const rEl = document.getElementById("runsList");
+        const runs = data.recent_runs || [];
+        if (!runs.length) {
+          rEl.textContent = "No previous cloud runs yet.";
+        } else {
+          rEl.innerHTML = runs.map(r => `
+            <div class="run-row">
+              <div>
+                <div style="font-weight:600;color:var(--text)">#${r.run_number || "?"} · ${r.us_date || ""} (${(r.status || "").toUpperCase()})</div>
+                <div style="color:var(--muted);font-size:0.78rem">${r.title || ""}</div>
+              </div>
+              ${r.run_url ? `<a class="link" style="margin-top:0" href="${r.run_url}" target="_blank" rel="noopener">Logs</a>` : ""}
+            </div>
+          `).join("");
+        }
+      } catch (e) {
+        document.getElementById("phaseText").textContent = "Waiting for first status update...";
+      }
+    }
+
+    loadStatus();
+    setInterval(loadStatus, 15000);
+  </script>
+</body>
+</html>
