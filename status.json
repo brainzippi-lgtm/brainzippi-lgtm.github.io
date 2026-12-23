@@ -1,14 +1,14 @@
 {
   "channel": "@Brainzippi",
   "status": "success",
-  "phase": "Dec 24 US audience batch scheduled + Cloud Run #1 passed",
+  "phase": "SEO upgraded + Dec 24 US audience batch scheduled",
   "us_date": "2026-12-23",
   "run_number": "1",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51397521532",
-  "started_at_utc": "2026-12-23T17:42:40Z",
-  "updated_at_utc": "2026-12-23T18:00:00Z",
+  "started_at_utc": "2026-12-23T18:14:43Z",
+  "updated_at_utc": "2026-12-23T18:14:43Z",
   "long_video": {
-    "title": "Can You Recognize These 7 Famous World Landmarks? Only 5% Get All 7!",
+    "title": "Guess 7 Famous World Landmarks in 5s! (95% Fail #7)",
     "duration_sec": 148.37,
     "url": "https://youtu.be/uyiebVR28P8",
     "publish_at_utc": "2026-12-24T21:00:00Z",
@@ -17,14 +17,14 @@
   "shorts": [
     {
       "short_index": 1,
-      "title": "Where is this famous statue? #shorts #travel #brainfacts",
+      "title": "Where Is This Famous Statue? #shorts #quiz #trivia",
       "duration_sec": 19.0,
       "url": "https://youtu.be/V6bcyx7ZfO4",
       "publish_at_utc": "2026-12-24T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Which tower is this? #shorts #geography #brainfacts",
+      "title": "Guess This Famous Tower in 5s! #shorts #quiz #trivia",
       "duration_sec": 18.77,
       "url": "https://youtu.be/33bY7ZB2myw",
       "publish_at_utc": "2026-12-25T00:30:00Z"
@@ -34,10 +34,10 @@
     {
       "run_number": "1",
       "status": "success",
-      "phase": "Cloud smoke test passed (9m 32s)",
+      "phase": "SEO upgraded + Dec 24 US audience batch scheduled",
       "us_date": "2026-12-23",
-      "title": "Cloud Smoke Test (1 Short + 3 Rounds)",
-      "updated_at_utc": "2026-12-23T17:52:12Z",
+      "title": "Guess 7 Famous World Landmarks in 5s! (95% Fail #7)",
+      "updated_at_utc": "2026-12-23T18:14:43Z",
       "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51397521532",
       "long_url": "https://youtu.be/uyiebVR28P8"
     }
