@@ -1,36 +1,46 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "success",
+  "phase": "Rendered & scheduled for US audience",
   "us_date": "2026-12-24",
   "run_number": "2",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51587308469",
   "started_at_utc": "2026-12-24T12:42:27Z",
-  "updated_at_utc": "2026-12-24T12:42:27Z",
+  "updated_at_utc": "2026-12-24T12:58:16Z",
   "long_video": {
-    "title": "Guess 7 Famous World Landmarks in 5s! (95% Fail #7)",
-    "duration_sec": 148.37,
-    "url": "https://youtu.be/uyiebVR28P8",
+    "title": "Can You Name These 7 Iconic Symbols? (95% Fail #7)",
+    "duration_sec": 149.46,
+    "url": "https://youtu.be/nbjY1DYdZJg",
     "publish_at_utc": "2026-12-24T21:00:00Z",
     "privacy_status": "private"
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Where Is This Famous Statue? #shorts #quiz #trivia",
-      "duration_sec": 19.0,
-      "url": "https://youtu.be/V6bcyx7ZfO4",
+      "title": "Can You Name This Famous Painting? #shorts #quiz #trivia",
+      "duration_sec": 17.34,
+      "url": "https://youtu.be/VfmBE-CgFNk",
       "publish_at_utc": "2026-12-24T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Guess This Famous Tower in 5s! #shorts #quiz #trivia",
-      "duration_sec": 18.77,
-      "url": "https://youtu.be/33bY7ZB2myw",
+      "title": "Guess The Country Flag! #shorts #trivia #quiz",
+      "duration_sec": 16.84,
+      "url": "https://youtu.be/tlZNJ2QVa8o",
       "publish_at_utc": "2026-12-25T00:30:00Z"
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "2",
+      "status": "success",
+      "phase": "Rendered & scheduled for US audience",
+      "us_date": "2026-12-24",
+      "title": "Can You Name These 7 Iconic Symbols? (95% Fail #7)",
+      "updated_at_utc": "2026-12-24T12:58:16Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51587308469",
+      "long_url": "https://youtu.be/nbjY1DYdZJg"
+    },
     {
       "run_number": "1",
       "status": "success",
