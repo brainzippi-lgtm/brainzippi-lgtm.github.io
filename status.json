@@ -1,36 +1,46 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "success",
+  "phase": "Rendered & scheduled for US audience",
   "us_date": "2026-12-25",
   "run_number": "3",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51785826825",
   "started_at_utc": "2026-12-25T12:34:31Z",
-  "updated_at_utc": "2026-12-25T12:34:31Z",
+  "updated_at_utc": "2026-12-25T12:50:30Z",
   "long_video": {
-    "title": "Can You Name These 7 Iconic Symbols? (95% Fail #7)",
-    "duration_sec": 149.46,
-    "url": "https://youtu.be/nbjY1DYdZJg",
-    "publish_at_utc": "2026-12-24T21:00:00Z",
+    "title": "Guess All 7 Animal Superpowers! Only 5% Get #7",
+    "duration_sec": 141.85,
+    "url": "https://youtu.be/Shte64m8kQM",
+    "publish_at_utc": "2026-12-25T21:00:00Z",
     "privacy_status": "private"
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Name This Famous Painting? #shorts #quiz #trivia",
-      "duration_sec": 17.34,
-      "url": "https://youtu.be/VfmBE-CgFNk",
-      "publish_at_utc": "2026-12-24T16:00:00Z"
+      "title": "Can You Identify This Animal? #shorts #quiz #trivia",
+      "duration_sec": 17.99,
+      "url": "https://youtu.be/qwr382WEiiE",
+      "publish_at_utc": "2026-12-25T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Guess The Country Flag! #shorts #trivia #quiz",
-      "duration_sec": 16.84,
-      "url": "https://youtu.be/tlZNJ2QVa8o",
-      "publish_at_utc": "2026-12-25T00:30:00Z"
+      "title": "Which Animal Is This? #shorts #quiz #trivia",
+      "duration_sec": 18.49,
+      "url": "https://youtu.be/UYmnUx8OBc0",
+      "publish_at_utc": "2026-12-26T00:30:00Z"
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "3",
+      "status": "success",
+      "phase": "Rendered & scheduled for US audience",
+      "us_date": "2026-12-25",
+      "title": "Guess All 7 Animal Superpowers! Only 5% Get #7",
+      "updated_at_utc": "2026-12-25T12:50:30Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51785826825",
+      "long_url": "https://youtu.be/Shte64m8kQM"
+    },
     {
       "run_number": "2",
       "status": "success",
