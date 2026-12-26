@@ -1,36 +1,45 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "failed",
+  "phase": "Run failed — open GitHub Actions logs",
   "us_date": "2026-12-26",
   "run_number": "4",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51948139092",
   "started_at_utc": "2026-12-26T12:32:02Z",
-  "updated_at_utc": "2026-12-26T12:32:02Z",
+  "updated_at_utc": "2026-12-26T12:45:33Z",
   "long_video": {
-    "title": "Guess All 7 Animal Superpowers! Only 5% Get #7",
-    "duration_sec": 141.85,
-    "url": "https://youtu.be/Shte64m8kQM",
-    "publish_at_utc": "2026-12-25T21:00:00Z",
-    "privacy_status": "private"
+    "title": "Guess These 7 Dinosaur Giants! Only 5% Pass #7",
+    "duration_sec": null,
+    "url": null,
+    "publish_at_utc": null
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Identify This Animal? #shorts #quiz #trivia",
-      "duration_sec": 17.99,
-      "url": "https://youtu.be/qwr382WEiiE",
-      "publish_at_utc": "2026-12-25T16:00:00Z"
+      "title": "Can You Name This Giant? #shorts #quiz #trivia",
+      "duration_sec": null,
+      "url": null,
+      "publish_at_utc": null
     },
     {
       "short_index": 2,
-      "title": "Which Animal Is This? #shorts #quiz #trivia",
-      "duration_sec": 18.49,
-      "url": "https://youtu.be/UYmnUx8OBc0",
-      "publish_at_utc": "2026-12-26T00:30:00Z"
+      "title": "Identify This Ancient Creature! #shorts #quiz #trivia",
+      "duration_sec": null,
+      "url": null,
+      "publish_at_utc": null
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "4",
+      "status": "failed",
+      "phase": "Run failed — open GitHub Actions logs",
+      "us_date": "2026-12-26",
+      "title": "Guess These 7 Dinosaur Giants! Only 5% Pass #7",
+      "updated_at_utc": "2026-12-26T12:45:33Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51948139092",
+      "long_url": null
+    },
     {
       "run_number": "3",
       "status": "success",
