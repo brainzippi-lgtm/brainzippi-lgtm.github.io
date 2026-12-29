@@ -1,35 +1,46 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "success",
+  "phase": "Rendered & scheduled for US audience",
   "us_date": "2026-12-29",
   "run_number": "7",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/52523126507",
   "started_at_utc": "2026-12-29T12:43:41Z",
-  "updated_at_utc": "2026-12-29T12:43:41Z",
+  "updated_at_utc": "2026-12-29T12:58:17Z",
   "long_video": {
-    "title": "Guess All 7 Ocean Creatures in 5s! (95% Fail #7)",
-    "duration_sec": null,
-    "url": null,
-    "publish_at_utc": null
+    "title": "Guess All 7 Body & Invention Wonders! (95% Fail #7)",
+    "duration_sec": 137.47,
+    "url": "https://youtu.be/F_9wE_GaD8c",
+    "publish_at_utc": "2026-12-29T21:00:00Z",
+    "privacy_status": "private"
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Spot The Secret Ocean Predator? #shorts #quiz #trivia",
-      "duration_sec": null,
-      "url": null,
-      "publish_at_utc": null
+      "title": "Can You Pass This Sense Quiz? #shorts #quiz #trivia",
+      "duration_sec": 15.81,
+      "url": "https://youtu.be/Ak5shtUagG8",
+      "publish_at_utc": "2026-12-29T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Name This Deep Sea Giant! #shorts #quiz #trivia",
-      "duration_sec": null,
-      "url": null,
-      "publish_at_utc": null
+      "title": "Name This Invention! #shorts #quiz #trivia",
+      "duration_sec": 16.6,
+      "url": "https://youtu.be/Ec4DeOtNlWU",
+      "publish_at_utc": "2026-12-30T00:30:00Z"
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "7",
+      "status": "success",
+      "phase": "Rendered & scheduled for US audience",
+      "us_date": "2026-12-29",
+      "title": "Guess All 7 Body & Invention Wonders! (95% Fail #7)",
+      "updated_at_utc": "2026-12-29T12:58:17Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/52523126507",
+      "long_url": "https://youtu.be/F_9wE_GaD8c"
+    },
     {
       "run_number": "6",
       "status": "failed",
