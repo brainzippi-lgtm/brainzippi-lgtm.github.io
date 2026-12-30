@@ -1,36 +1,46 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "success",
+  "phase": "Rendered & scheduled for US audience",
   "us_date": "2026-12-30",
   "run_number": "8",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/52751659478",
   "started_at_utc": "2026-12-30T12:38:52Z",
-  "updated_at_utc": "2026-12-30T12:38:52Z",
+  "updated_at_utc": "2026-12-30T12:55:33Z",
   "long_video": {
-    "title": "Guess All 7 Body & Invention Wonders! (95% Fail #7)",
-    "duration_sec": 137.47,
-    "url": "https://youtu.be/F_9wE_GaD8c",
-    "publish_at_utc": "2026-12-29T21:00:00Z",
+    "title": "Can You Name These 7 Sparkling Gems? (95% Fail #7)",
+    "duration_sec": 140.49,
+    "url": "https://youtu.be/L6UYjfV1R1g",
+    "publish_at_utc": "2026-12-30T21:00:00Z",
     "privacy_status": "private"
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Pass This Sense Quiz? #shorts #quiz #trivia",
-      "duration_sec": 15.81,
-      "url": "https://youtu.be/Ak5shtUagG8",
-      "publish_at_utc": "2026-12-29T16:00:00Z"
+      "title": "Can You Spot The REAL Diamond? #shorts #quiz #trivia",
+      "duration_sec": 17.15,
+      "url": "https://youtu.be/6RNFQvs85-0",
+      "publish_at_utc": "2026-12-30T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Name This Invention! #shorts #quiz #trivia",
-      "duration_sec": 16.6,
-      "url": "https://youtu.be/Ec4DeOtNlWU",
-      "publish_at_utc": "2026-12-30T00:30:00Z"
+      "title": "Identify This Rare Crystal! #shorts #quiz #trivia",
+      "duration_sec": 17.94,
+      "url": "https://youtu.be/CYernZlB9wE",
+      "publish_at_utc": "2026-12-31T00:30:00Z"
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "8",
+      "status": "success",
+      "phase": "Rendered & scheduled for US audience",
+      "us_date": "2026-12-30",
+      "title": "Can You Name These 7 Sparkling Gems? (95% Fail #7)",
+      "updated_at_utc": "2026-12-30T12:55:33Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/52751659478",
+      "long_url": "https://youtu.be/L6UYjfV1R1g"
+    },
     {
       "run_number": "7",
       "status": "success",
