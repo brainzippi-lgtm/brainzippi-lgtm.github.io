@@ -1,35 +1,46 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "success",
+  "phase": "Rendered & scheduled for US audience",
   "us_date": "2027-01-02",
   "run_number": "12",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341299171",
   "started_at_utc": "2027-01-02T18:44:51Z",
-  "updated_at_utc": "2027-01-02T18:44:51Z",
+  "updated_at_utc": "2027-01-02T19:03:06Z",
   "long_video": {
-    "title": "Can You Name These 7 World Icons? (95% Fail #7)",
-    "duration_sec": null,
-    "url": null,
-    "publish_at_utc": null
+    "title": "Guess All 7 Animal Superpowers! (95% Fail #7)",
+    "duration_sec": 155.54,
+    "url": "https://youtu.be/WWJ19_3A1Ro",
+    "publish_at_utc": "2027-01-02T21:00:00Z",
+    "privacy_status": "private"
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Name This Famous Painting? #shorts #quiz #trivia",
-      "duration_sec": null,
-      "url": null,
-      "publish_at_utc": null
+      "title": "Guess This Animal Superpower! #shorts #quiz #trivia",
+      "duration_sec": 20.68,
+      "url": "https://youtu.be/y7XADHaWobI",
+      "publish_at_utc": "2027-01-03T16:00:00Z"
     },
     {
       "short_index": 2,
-      "title": "Identify This Famous Flag! #shorts #trivia #quiz",
-      "duration_sec": null,
-      "url": null,
-      "publish_at_utc": null
+      "title": "Can You Pass This Animal Quiz? #shorts #quiz #trivia",
+      "duration_sec": 19.5,
+      "url": "https://youtu.be/TNSgWUCTtEQ",
+      "publish_at_utc": "2027-01-03T00:30:00Z"
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "12",
+      "status": "success",
+      "phase": "Rendered & scheduled for US audience",
+      "us_date": "2027-01-02",
+      "title": "Guess All 7 Animal Superpowers! (95% Fail #7)",
+      "updated_at_utc": "2027-01-02T19:03:06Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341299171",
+      "long_url": "https://youtu.be/WWJ19_3A1Ro"
+    },
     {
       "run_number": "11",
       "status": "failed",
@@ -119,16 +130,6 @@
       "updated_at_utc": "2026-12-25T12:50:30Z",
       "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51785826825",
       "long_url": "https://youtu.be/Shte64m8kQM"
-    },
-    {
-      "run_number": "2",
-      "status": "success",
-      "phase": "Rendered & scheduled for US audience",
-      "us_date": "2026-12-24",
-      "title": "Can You Name These 7 Iconic Symbols? (95% Fail #7)",
-      "updated_at_utc": "2026-12-24T12:58:16Z",
-      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51587308469",
-      "long_url": "https://youtu.be/nbjY1DYdZJg"
     }
   ]
 }
