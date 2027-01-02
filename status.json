@@ -1,14 +1,14 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "failed",
+  "phase": "Run failed — open GitHub Actions logs",
   "us_date": "2027-01-02",
   "run_number": "11",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53297661297",
   "started_at_utc": "2027-01-02T12:30:49Z",
-  "updated_at_utc": "2027-01-02T12:30:49Z",
+  "updated_at_utc": "2027-01-02T12:44:55Z",
   "long_video": {
-    "title": "Guess These 7 Earth Wonders! Only 5% Pass #7",
+    "title": "Can You Name These 7 World Icons? (95% Fail #7)",
     "duration_sec": null,
     "url": null,
     "publish_at_utc": null
@@ -16,20 +16,30 @@
   "shorts": [
     {
       "short_index": 1,
-      "title": "Can You Spot The Tornado? #shorts #quiz #trivia",
+      "title": "Can You Name This Famous Painting? #shorts #quiz #trivia",
       "duration_sec": null,
       "url": null,
       "publish_at_utc": null
     },
     {
       "short_index": 2,
-      "title": "Name This Volcano! #shorts #quiz #trivia",
+      "title": "Identify This Famous Flag! #shorts #trivia #quiz",
       "duration_sec": null,
       "url": null,
       "publish_at_utc": null
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "11",
+      "status": "failed",
+      "phase": "Run failed — open GitHub Actions logs",
+      "us_date": "2027-01-02",
+      "title": "Can You Name These 7 World Icons? (95% Fail #7)",
+      "updated_at_utc": "2027-01-02T12:44:55Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53297661297",
+      "long_url": null
+    },
     {
       "run_number": "10",
       "status": "failed",
@@ -119,16 +129,6 @@
       "updated_at_utc": "2026-12-24T12:58:16Z",
       "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51587308469",
       "long_url": "https://youtu.be/nbjY1DYdZJg"
-    },
-    {
-      "run_number": "1",
-      "status": "success",
-      "phase": "SEO upgraded + Dec 24 US audience batch scheduled",
-      "us_date": "2026-12-23",
-      "title": "Guess 7 Famous World Landmarks in 5s! (95% Fail #7)",
-      "updated_at_utc": "2026-12-23T18:14:43Z",
-      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51397521532",
-      "long_url": "https://youtu.be/uyiebVR28P8"
     }
   ]
 }
