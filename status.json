@@ -1,12 +1,12 @@
 {
   "channel": "@Brainzippi",
-  "status": "success",
-  "phase": "Rendered & scheduled for US audience",
+  "status": "running",
+  "phase": "Rendering quiz videos & audio in cloud...",
   "us_date": "2027-01-02",
-  "run_number": "12",
-  "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341299171",
-  "started_at_utc": "2027-01-02T18:44:51Z",
-  "updated_at_utc": "2027-01-02T19:03:06Z",
+  "run_number": "13",
+  "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341365515",
+  "started_at_utc": "2027-01-02T19:03:21Z",
+  "updated_at_utc": "2027-01-02T19:03:21Z",
   "long_video": {
     "title": "Guess All 7 Animal Superpowers! (95% Fail #7)",
     "duration_sec": 155.54,
