@@ -1,36 +1,45 @@
 {
   "channel": "@Brainzippi",
-  "status": "running",
-  "phase": "Rendering quiz videos & audio in cloud...",
+  "status": "failed",
+  "phase": "Run failed — open GitHub Actions logs",
   "us_date": "2027-01-02",
   "run_number": "13",
   "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341365515",
   "started_at_utc": "2027-01-02T19:03:21Z",
-  "updated_at_utc": "2027-01-02T19:03:21Z",
+  "updated_at_utc": "2027-01-02T19:05:19Z",
   "long_video": {
-    "title": "Guess All 7 Animal Superpowers! (95% Fail #7)",
-    "duration_sec": 155.54,
-    "url": "https://youtu.be/WWJ19_3A1Ro",
-    "publish_at_utc": "2027-01-02T21:00:00Z",
-    "privacy_status": "private"
+    "title": "Can You Name These 7 Ancient Creatures? (95% Fail #7)",
+    "duration_sec": null,
+    "url": null,
+    "publish_at_utc": null
   },
   "shorts": [
     {
       "short_index": 1,
-      "title": "Guess This Animal Superpower! #shorts #quiz #trivia",
-      "duration_sec": 20.68,
-      "url": "https://youtu.be/y7XADHaWobI",
-      "publish_at_utc": "2027-01-03T16:00:00Z"
+      "title": "Can You Identify This Dinosaur? #shorts #quiz #trivia",
+      "duration_sec": null,
+      "url": null,
+      "publish_at_utc": null
     },
     {
       "short_index": 2,
-      "title": "Can You Pass This Animal Quiz? #shorts #quiz #trivia",
-      "duration_sec": 19.5,
-      "url": "https://youtu.be/TNSgWUCTtEQ",
-      "publish_at_utc": "2027-01-03T00:30:00Z"
+      "title": "Guess The Fossil! #shorts #quiz #trivia",
+      "duration_sec": null,
+      "url": null,
+      "publish_at_utc": null
     }
   ],
   "recent_runs": [
+    {
+      "run_number": "13",
+      "status": "failed",
+      "phase": "Run failed — open GitHub Actions logs",
+      "us_date": "2027-01-02",
+      "title": "Can You Name These 7 Ancient Creatures? (95% Fail #7)",
+      "updated_at_utc": "2027-01-02T19:05:19Z",
+      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/53341365515",
+      "long_url": null
+    },
     {
       "run_number": "12",
       "status": "success",
@@ -120,16 +129,6 @@
       "updated_at_utc": "2026-12-26T12:45:33Z",
       "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51948139092",
       "long_url": null
-    },
-    {
-      "run_number": "3",
-      "status": "success",
-      "phase": "Rendered & scheduled for US audience",
-      "us_date": "2026-12-25",
-      "title": "Guess All 7 Animal Superpowers! Only 5% Get #7",
-      "updated_at_utc": "2026-12-25T12:50:30Z",
-      "run_url": "https://github.com/brainzippi-lgtm/brainzippi-automation/actions/runs/51785826825",
-      "long_url": "https://youtu.be/Shte64m8kQM"
     }
   ]
 }
